@@ -881,3 +881,11 @@ html body .qz-inline h3{font-family:var(--display)!important;font-weight:700;fon
 /* כפתור ניהול – רק למי שמחובר לפאנל */
 .adm-btn{position:fixed;top:50%;left:0;transform:translateY(-50%);z-index:70;background:#2A1D14;color:#FAF5EE;text-decoration:none;font-weight:700;font-size:.85rem;padding:.7rem .55rem;border-radius:0 12px 12px 0;writing-mode:vertical-rl;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .adm-btn:hover{background:#4A2C1C}
+/* מובייל: שום דבר לא חורג מרוחב המסך */
+@media (max-width:900px){
+.post-grid{grid-template-columns:minmax(0,1fr)}
+.post-body,.ga-text,.post-hero{min-width:0;overflow-wrap:anywhere}
+.pill{white-space:normal;max-width:100%;text-align:center;justify-content:center}
+.post-body img,.post-body video,.post-body iframe,.post-body table{max-width:100%;height:auto}
+.fab{min-width:0;white-space:normal;text-align:center;line-height:1.2}
+}
