@@ -889,3 +889,11 @@ html body .qz-inline h3{font-family:var(--display)!important;font-weight:700;fon
 .post-body img,.post-body video,.post-body iframe,.post-body table{max-width:100%;height:auto}
 .fab{min-width:0;white-space:normal;text-align:center;line-height:1.2}
 }
+/* 12/12: הכותרת נכנסת במסך הטלפון */
+.nav .brand{min-width:0}
+@media (max-width:640px){.nav-ic .ic-soc{display:none!important}.nav .pill{padding:.5rem .85rem;font-size:.88rem;white-space:nowrap}.nav .brand b{font-size:1.7rem}}
+/* 12/12: "פגישת אבחון וייעוץ ללא עלות" לחיץ לוואטסאפ */
+a.free{text-decoration:none;cursor:pointer;transition:background .2s}a.free:hover,a.free:focus-visible{background:rgba(255,255,255,.28)}
+/* 12/12: בדף צור קשר הטופס ראשון, ובמחשב נשאר צמוד בגלילה */
+#v-reach .rinfo .ctaexp{margin:0 0 .4rem}
+@media (min-width:821px) and (min-height:760px){#v-reach .rform{position:sticky;top:6.5rem}}
