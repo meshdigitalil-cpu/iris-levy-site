@@ -82,7 +82,7 @@ ck.addEventListener('click',function(e){var b=e.target.closest('[data-ck]');if(!
 </script><script>
 (function(){var b=document.querySelector('.a11y-btn'),pan=document.getElementById('a11y'),t;
 function tuck(){clearTimeout(t);t=setTimeout(function(){if(pan.hidden)b.classList.add('tucked')},2500)}
-setTimeout(function(){if(pan.hidden)b.classList.add('tucked')},4000);
+setTimeout(function(){if(pan.hidden)b.classList.add('tucked')},innerWidth<=600?0:4000);
 b.addEventListener('click',function(){b.classList.remove('tucked');setTimeout(function(){if(pan.hidden)tuck()},50)});
 document.addEventListener('click',function(e){if(!pan.hidden||e.target.closest('.a11y-btn,#a11y'))return;tuck()});
 })();
