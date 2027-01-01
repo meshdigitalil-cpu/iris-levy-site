@@ -897,3 +897,6 @@ a.free{text-decoration:none;cursor:pointer;transition:background .2s}a.free:hove
 /* 12/12: בדף צור קשר הטופס ראשון, ובמחשב נשאר צמוד בגלילה */
 #v-reach .rinfo .ctaexp{margin:0 0 .4rem}
 @media (min-width:821px) and (min-height:760px){#v-reach .rform{position:sticky;top:6.5rem}}
+/* שורה במסך הראשון בטלפון: מה ואיפה */
+html body .hero-loc{display:none}
+@media (max-width:820px){html body .hero-low .hero-loc{display:block;color:#F6B27C;font-weight:600;font-size:1.2rem;line-height:1.35;margin:.1rem 0 .45rem}}
